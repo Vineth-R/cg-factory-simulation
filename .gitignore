@@ -13,3 +13,5 @@ factory.exe
 ehthumbs.db
 Thumbs.db
 PRESENTATION_GUIDE.md
+.vscode/
+rename.py
